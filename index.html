@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💕</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: url('data:image/jpeg;base64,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') center/cover;
+            background-attachment: fixed;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255, 255, 255, 0.1);
+            z-index: 0;
+        }
+        
+        #loading-page,
+        #letter-page,
+        #error-page {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Loading Page Styles */
+        #loading-page {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .envelope-wrapper {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .envelope-wrapper:hover {
+            transform: scale(1.05);
+        }
+
+        .envelope {
+            position: relative;
+            width: 200px;
+            height: 140px;
+        }
+
+        .envelope-back {
+            position: absolute;
+            width: 200px;
+            height: 140px;
+            background: #ffb3d9;
+            border-radius: 5px;
+        }
+
+        .envelope-front {
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-left: 100px solid transparent;
+            border-right: 100px solid transparent;
+            border-bottom: 70px solid #ff85c0;
+            top: 0;
+            z-index: 3;
+        }
+
+        .envelope-flap {
+            position: absolute;
+            width: 0;
+            height: 0;
+            border-left: 100px solid transparent;
+            border-right: 100px solid transparent;
+            border-top: 70px solid #ff6bb5;
+            top: 0;
+            z-index: 4;
+            transform-origin: top center;
+            transition: transform 0.6s ease;
+        }
+
+        .envelope-wrapper:hover .envelope-flap {
+            transform: rotateX(180deg);
+        }
+
+        .heart-pulse {
+            width: 30px;
+            height: 30px;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 5;
+        }
+
+        .heart-pulse::before,
+        .heart-pulse::after {
+            content: "";
+            position: absolute;
+            width: 15px;
+            height: 24px;
+            background: #ff1744;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .heart-pulse::before {
+            left: 15px;
+            transform: rotate(-45deg);
+            transform-origin: 0 100%;
+        }
+
+        .heart-pulse::after {
+            left: 0;
+            transform: rotate(45deg);
+            transform-origin: 100% 100%;
+        }
+
+        .click-text {
+            font-size: 18px;
+            color: #ff1744;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Letter Page Styles */
+        #letter-page {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .letter {
+            background: white;
+            padding: 50px 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(255, 20, 147, 0.2);
+            max-width: 500px;
+            text-align: center;
+            animation: slideIn 0.8s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .letter h1 {
+            color: #ff1744;
+            font-size: 32px;
+            margin-bottom: 20px;
+            font-family: 'Brush Script MT', cursive;
+        }
+
+        .letter p {
+            font-size: 20px;
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        button {
+            padding: 15px 40px;
+            font-size: 18px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .yes-btn {
+            background: linear-gradient(135deg, #ff6b9d 0%, #ff1744 100%);
+            color: white;
+        }
+
+        .yes-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(255, 23, 68, 0.4);
+        }
+
+        .no-btn {
+            background: #f0f0f0;
+            color: #666;
+        }
+
+        .no-btn:hover {
+            background: #e0e0e0;
+            transform: scale(1.05);
+        }
+
+        /* Error Page Styles */
+        #error-page {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .error-box {
+            background: white;
+            padding: 50px 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(255, 20, 147, 0.2);
+            max-width: 500px;
+            text-align: center;
+            animation: shake 0.5s;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-10px); }
+            75% { transform: translateX(10px); }
+        }
+
+        .error-box h1 {
+            color: #ff1744;
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .error-box p {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        /* Confetti Styles */
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #ff1744;
+            position: absolute;
+            animation: confetti-fall 3s linear forwards;
+        }
+
+        @keyframes confetti-fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        @keyframes slideOut {
+            to {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .letter {
+                padding: 30px 20px;
+                max-width: 90%;
+            }
+
+            .letter h1 {
+                font-size: 24px;
+            }
+
+            .letter p {
+                font-size: 16px;
+            }
+
+            button {
+                padding: 12px 30px;
+                font-size: 16px;
+            }
+
+            .buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .envelope {
+                width: 150px;
+                height: 105px;
+            }
+
+            .envelope-back {
+                width: 150px;
+                height: 105px;
+            }
+
+            .envelope-front {
+                border-left: 75px solid transparent;
+                border-right: 75px solid transparent;
+                border-bottom: 52.5px solid #ff85c0;
+            }
+
+            .envelope-flap {
+                border-left: 75px solid transparent;
+                border-right: 75px solid transparent;
+                border-top: 52.5px solid #ff6bb5;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Page -->
+    <div id="loading-page">
+        <div class="envelope-wrapper" onclick="openEnvelope()">
+            <div class="envelope">
+                <div class="envelope-back"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-front"></div>
+                <div class="heart-pulse"></div>
+            </div>
+        </div>
+        <div class="click-text">✨ Click to open ✨</div>
+    </div>
+
+    <!-- Letter Page -->
+    <div id="letter-page">
+        <div class="letter">
+            <h1>💕 Dear Ms. Shari Pari 💕</h1>
+            <p style="font-size: 18px; line-height: 1.8; text-align: left; margin-bottom: 25px;">
+                Please do me the honour of being my Valentine this year and every year. 
+                Kindly RSVP by clicking on the given button below.
+            </p>
+            <p style="font-size: 18px; text-align: left; margin-bottom: 30px;">
+                Yours lovingly,<br>
+                <span style="font-style: italic; color: #ff1744;">Himmu OP</span>
+            </p>
+            <div class="buttons">
+                <button class="yes-btn" onclick="sayYes()">Yayyyyyy! 💗</button>
+                <button class="no-btn" onclick="sayNo()">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Page -->
+    <div id="error-page">
+        <div class="error-box">
+            <h1>ERROR 404</h1>
+            <p>Oops! "No" button not found! 😊</p>
+            <p>Please click "Yayyyyyy!" to continue</p>
+            <button class="yes-btn" onclick="sayYes()">Yayyyyyy! 💗</button>
+        </div>
+    </div>
+
+    <script>
+        function openEnvelope() {
+            const loadingPage = document.getElementById('loading-page');
+            const letterPage = document.getElementById('letter-page');
+            
+            loadingPage.style.animation = 'slideOut 0.5s ease forwards';
+            
+            setTimeout(() => {
+                loadingPage.classList.add('hidden');
+                letterPage.style.display = 'flex';
+            }, 500);
+        }
+
+        function sayYes() {
+            createConfetti();
+            
+            // Change the content to a success message
+            const letterPage = document.getElementById('letter-page');
+            const errorPage = document.getElementById('error-page');
+            
+            if (!errorPage.classList.contains('hidden')) {
+                errorPage.classList.add('hidden');
+            }
+            
+            letterPage.innerHTML = `
+                <div class="letter">
+                    <h1>🎉 Yayyyyyy! 🎉</h1>
+                    <p style="font-size: 28px; color: #ff1744;">
+                        You've made me the happiest! 💕
+                    </p>
+                    <p style="font-size: 20px;">
+                        Can't wait to spend Valentine's Day with you! 
+                    </p>
+                    <p style="font-size: 60px; margin: 20px 0;">
+                        😍💖✨
+                    </p>
+                </div>
+            `;
+            letterPage.style.display = 'flex';
+        }
+
+        function sayNo() {
+            const letterPage = document.getElementById('letter-page');
+            const errorPage = document.getElementById('error-page');
+            
+            letterPage.classList.add('hidden');
+            errorPage.style.display = 'flex';
+        }
+
+        function createConfetti() {
+            const colors = ['#ff1744', '#ff6b9d', '#ffc0cb', '#ff85c0', '#ffb3d9', '#9c27b0', '#e91e63'];
+            const confettiCount = 150;
+
+            for (let i = 0; i < confettiCount; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.width = (Math.random() * 10 + 5) + 'px';
+                    confetti.style.height = (Math.random() * 10 + 5) + 'px';
+                    confetti.style.animationDelay = Math.random() * 0.5 + 's';
+                    confetti.style.animationDuration = (Math.random() * 2 + 2) + 's';
+                    
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => {
+                        confetti.remove();
+                    }, 3000);
+                }, i * 10);
+            }
+        }
+    </script>
+</body>
+</html>
